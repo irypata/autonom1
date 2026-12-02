@@ -11,6 +11,13 @@ import com.qualcomm.robotcore.hardware.DcMotorSimple;
 import com.qualcomm.robotcore.hardware.Servo;
 import com.qualcomm.robotcore.hardware.ServoImplEx;
 import com.qualcomm.robotcore.util.ElapsedTime;
+import com.pedropathing.api.Paths;
+import com.pedropathing.api.PoseFactory;
+import com.pedropathing.follower.Follower;
+import com.pedropathing.math.Pose;
+import com.pedropathing.paths.Path;
+import com.pedropathing.ivy.Command;
+import com.pedropathing.ivy.Scheduler;
 
 public abstract class Robot extends LinearOpMode {
     ElapsedTime timer = new ElapsedTime();
@@ -93,5 +100,9 @@ public abstract class Robot extends LinearOpMode {
     }
     public void loaderOFF() {
         loader.setPosition(0);
+    }
+    protected final PoseFactory base = PoseFactory.degrees();
+    protected Pose mirrorComplet(double x, double y, double heading) {
+        return base.of(141.5 - x, 141.5 - y, (heading + 180) % 360);
     }
 }
