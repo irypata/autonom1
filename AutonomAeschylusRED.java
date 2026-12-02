@@ -21,35 +21,33 @@ import org.firstinspires.ftc.teamcode.pedro.Constants;
 @Autonomous(name = "AeschylusRED")
 public class AutonomAeschylusRED extends Robot{
     private Follower follower;
-
-    private final PoseFactory poseFactory = PoseFactory.degrees().mirrorX(70.75).mirrorY(70.75);
-
-    private final Pose start = poseFactory.of(81, 8, 90);
-    private final Pose path1 = poseFactory.of(81, 114.2641, 270);
-    private final Pose point2Start = poseFactory.of(81, 114.2641, 270);
-    private final Pose point2 = poseFactory.of(134.3731, 134.0088, 250);
-    private final Pose point2Control1 = poseFactory.of(107.562, 114.9446, 0);
-    private final Pose point3Start = poseFactory.of(134.3731, 134.0088, 250);
-    private final Pose point3 = poseFactory.of(81.2394, 9, 90);
-    private final Pose point3Control1 = poseFactory.of(59.7103, 114.7325, 0);
-    private final Pose point3Control2 = poseFactory.of(86.7465, 103.562, 0);
-    private final Pose point3Control3 = poseFactory.of(80.6497, 16.6212, 0);
-    private final Pose point4Start = poseFactory.of(81.2394, 9, 90);
-    private final Pose point4 = poseFactory.of(94.9186, 9.9093, 90);
-    private final Pose point4Control1 = poseFactory.of(86.4032, 17.3452, 0);
-    private final Pose point5Start = poseFactory.of(94.9186, 9.9093, 90);
-    private final Pose point5 = poseFactory.of(81.4022, 8.8221, 90);
-    private final Pose point5Control1 = poseFactory.of(86.4184, 18.1975, 0);
-    private final Pose point6Start = poseFactory.of(81.4022, 8.8221, 90);
-    private final Pose point6 = poseFactory.of(131.6231, 94.6204, 180);
-    private final Pose point6Control1 = poseFactory.of(80.6146, 33.0511, 0);
-    private final Pose point6Control2 = poseFactory.of(135.1111, 31.4304, 0);
-    private final Pose point6Control3 = poseFactory.of(109.2394, 99.9324, 0);
-    private final Pose point7Start = poseFactory.of(131.6231, 94.6204, 180);
-    private final Pose point7 = poseFactory.of(81.2311, 114.435, 270);
-    private final Pose point8Start = poseFactory.of(81.2311, 114.435, 270);
-    private final Pose point8 = poseFactory.of(131.9836, 45.7048, 270);
-    private final Pose point8Control1 = poseFactory.of(131.0463, 97.0148, 0);
+    
+    private final Pose start = mirrorComplet(81, 8, 90);
+    private final Pose path1 = mirrorComplet(81, 114.2641, 270);
+    private final Pose point2Start = mirrorComplet(81, 114.2641, 270);
+    private final Pose point2 = mirrorComplet(134.3731, 134.0088, 250);
+    private final Pose point2Control1 = mirrorComplet(107.562, 114.9446, 0);
+    private final Pose point3Start = mirrorComplet(134.3731, 134.0088, 250);
+    private final Pose point3 = mirrorComplet(81.2394, 9, 90);
+    private final Pose point3Control1 = mirrorComplet(59.7103, 114.7325, 0);
+    private final Pose point3Control2 = mirrorComplet(86.7465, 103.562, 0);
+    private final Pose point3Control3 = mirrorComplet(80.6497, 16.6212, 0);
+    private final Pose point4Start = mirrorComplet(81.2394, 9, 90);
+    private final Pose point4 = mirrorComplet(94.9186, 9.9093, 90);
+    private final Pose point4Control1 = mirrorComplet(86.4032, 17.3452, 0);
+    private final Pose point5Start = mirrorComplet(94.9186, 9.9093, 90);
+    private final Pose point5 = mirrorComplet(81.4022, 8.8221, 90);
+    private final Pose point5Control1 = mirrorComplet(86.4184, 18.1975, 0);
+    private final Pose point6Start = mirrorComplet(81.4022, 8.8221, 90);
+    private final Pose point6 = mirrorComplet(131.6231, 94.6204, 180);
+    private final Pose point6Control1 = mirrorComplet(80.6146, 33.0511, 0);
+    private final Pose point6Control2 = mirrorComplet(135.1111, 31.4304, 0);
+    private final Pose point6Control3 = mirrorComplet(109.2394, 99.9324, 0);
+    private final Pose point7Start = mirrorComplet(131.6231, 94.6204, 180);
+    private final Pose point7 = mirrorComplet(81.2311, 114.435, 270);
+    private final Pose point8Start = mirrorComplet(81.2311, 114.435, 270);
+    private final Pose point8 = mirrorComplet(131.9836, 45.7048, 270);
+    private final Pose point8Control1 = mirrorComplet(131.0463, 97.0148, 0);
 
 
     public Path path1() {
