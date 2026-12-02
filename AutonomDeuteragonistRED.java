@@ -21,15 +21,14 @@ import org.firstinspires.ftc.teamcode.pedro.Constants;
 @Autonomous(name = "DeuteragonistRED")
 public class AutonomDeuteragonistRED extends Robot {
     private Follower follower;
-    private final PoseFactory poseFactory = PoseFactory.degrees().mirrorX(70.75).mirrorY(70.75);
-    private final Pose start = poseFactory.of(86, 14, 90);
-    private final Pose path1 = poseFactory.of(94.3845, 7.0417, 90);
-    private final Pose path1Control1 = poseFactory.of(97.8638, 18.0492, 0);
-    private final Pose point2Start = poseFactory.of(94.3845, 7.0417, 90);
-    private final Pose point2 = poseFactory.of(86.1016, 13.874, 90);
-    private final Pose point2Control1 = poseFactory.of(97.8799, 18.0147, 0);
-    private final Pose point3Start = poseFactory.of(86.1016, 13.874, 90);
-    private final Pose point3 = poseFactory.of(132.6308, 25.1606, 90);
+    private final Pose start = mirrorComplet(86, 14, 90);
+    private final Pose path1 = mirrorComplet(94.3845, 7.0417, 90);
+    private final Pose path1Control1 = mirrorComplet(97.8638, 18.0492, 0);
+    private final Pose point2Start = mirrorComplet(94.3845, 7.0417, 90);
+    private final Pose point2 = mirrorComplet(86.1016, 13.874, 90);
+    private final Pose point2Control1 = mirrorComplet(97.8799, 18.0147, 0);
+    private final Pose point3Start = mirrorComplet(86.1016, 13.874, 90);
+    private final Pose point3 = mirrorComplet(132.6308, 25.1606, 90);
 
     public Path path1() {
         return Paths.curve(start, path1Control1, path1).linear(start, path1);
