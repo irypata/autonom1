@@ -21,23 +21,22 @@ import org.firstinspires.ftc.teamcode.pedro.Constants;
 @Autonomous(name = "ProtagonistBLUE")
 public class AutonomProtagonistBLUE extends Robot {
     private Follower follower;
-    private final PoseFactory poseFactory = PoseFactory.degrees().mirrorX(70.75).mirrorY(70.75);
-    private final Pose start = poseFactory.of(56, 14, 90);
-    private final Pose path1 = poseFactory.of(3.7931, 2.9854, 0);
-    private final Pose path1Control1 = poseFactory.of(20.7074, 21.9101, 0);
-    private final Pose path1Control2 = poseFactory.of(19.4547, 2.6011, 0);
-    private final Pose point2Start = poseFactory.of(3.7931, 2.9854, 0);
-    private final Pose point2 = poseFactory.of(55.3907, 14.1374, 90);
-    private final Pose point2Control1 = poseFactory.of(38.6963, 20.1864, 0);
-    private final Pose point3Start = poseFactory.of(55.3907, 14.1374, 90);
-    private final Pose point3 = poseFactory.of(9.0117, 46.8306, 0);
-    private final Pose point3Control1 = poseFactory.of(48.878, 47.0031, 0);
-    private final Pose point4Start = poseFactory.of(9.0117, 46.8306, 0);
-    private final Pose point4 = poseFactory.of(55.6151, 14.4185, 90);
-    private final Pose point4Control1 = poseFactory.of(49.643, 45.952, 0);
-    private final Pose point5Start = poseFactory.of(55.6151, 14.4185, 0);
-    private final Pose point5 = poseFactory.of(8.8493, 97.8159, 0);
-    private final Pose point5Control1 = poseFactory.of(8.8011, 48.8307, 0);
+    private final Pose start = mirrorComplet(56, 14, 90);
+    private final Pose path1 = mirrorComplet(3.7931, 2.9854, 0);
+    private final Pose path1Control1 = mirrorComplet(20.7074, 21.9101, 0);
+    private final Pose path1Control2 = mirrorComplet(19.4547, 2.6011, 0);
+    private final Pose point2Start = mirrorComplet(3.7931, 2.9854, 0);
+    private final Pose point2 = mirrorComplet(55.3907, 14.1374, 90);
+    private final Pose point2Control1 = mirrorComplet(38.6963, 20.1864, 0);
+    private final Pose point3Start = mirrorComplet(55.3907, 14.1374, 90);
+    private final Pose point3 = mirrorComplet(9.0117, 46.8306, 0);
+    private final Pose point3Control1 = mirrorComplet(48.878, 47.0031, 0);
+    private final Pose point4Start = mirrorComplet(9.0117, 46.8306, 0);
+    private final Pose point4 = mirrorComplet(55.6151, 14.4185, 90);
+    private final Pose point4Control1 = mirrorComplet(49.643, 45.952, 0);
+    private final Pose point5Start = mirrorComplet(55.6151, 14.4185, 0);
+    private final Pose point5 = mirrorComplet(8.8493, 97.8159, 0);
+    private final Pose point5Control1 = mirrorComplet(8.8011, 48.8307, 0);
 
     public Path path1() {
         return Paths.curve(start, path1Control1, path1Control2, path1).linear(start, path1);
