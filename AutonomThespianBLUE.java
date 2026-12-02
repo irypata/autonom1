@@ -22,30 +22,29 @@ import org.firstinspires.ftc.teamcode.pedro.Constants;
 public class AutonomThespianBLUE extends Robot {
     private Follower follower;
 
-    private final PoseFactory poseFactory = PoseFactory.degrees().mirrorX(70.75).mirrorY(70.75);
-    private final Pose start = poseFactory.of(56, 8, 90);
-    private final Pose path1 = poseFactory.of(4.9942, 4.5239, 50);
-    private final Pose path1Control1 = poseFactory.of(30.8074, 12.5149, 0);
-    private final Pose point2Start = poseFactory.of(4.9942, 4.5239, 50);
-    private final Pose point2 = poseFactory.of(57.8679, 124.2703, 270);
-    private final Pose point2Control1 = poseFactory.of(45.226, 27.8229, 0);
-    private final Pose point2Control2 = poseFactory.of(0, 97.4364, 0);
-    private final Pose point3Start = poseFactory.of(57.8679, 124.2703, 270);
-    private final Pose point3 = poseFactory.of(47.1539, 132.7987, 270);
-    private final Pose point3Control1 = poseFactory.of(45.8444, 123.0964, 0);
-    private final Pose point4Start = poseFactory.of(47.1539, 132.7987, 270);
-    private final Pose point4 = poseFactory.of(57.7479, 124.2304, 270);
-    private final Pose point4Control1 = poseFactory.of(45.7556, 123.1551, 0);
-    private final Pose point5Start = poseFactory.of(57.7479, 124.2304, 270);
-    private final Pose point5 = poseFactory.of(8.3555, 46.5212, 0);
-    private final Pose point5Control1 = poseFactory.of(13.6625, 102.5017, 0);
-    private final Pose point5Control2 = poseFactory.of(38.0615, 40.498, 0);
-    private final Pose point6Start = poseFactory.of(8.3555, 46.5212, 0);
-    private final Pose point6 = poseFactory.of(56.4117, 8.2043, 90);
-    private final Pose point6Control1 = poseFactory.of(36.6141, 46.8947, 0);
-    private final Pose point7Start = poseFactory.of(56.4117, 8.2043, 90);
-    private final Pose point7 = poseFactory.of(9.24, 98.0306, 0);
-    private final Pose point7Control1 = poseFactory.of(9.2278, 70.1487, 0);
+    private final Pose start = mirrorComplet(56, 8, 90);
+    private final Pose path1 = mirrorComplet(4.9942, 4.5239, 50);
+    private final Pose path1Control1 = mirrorComplet(30.8074, 12.5149, 0);
+    private final Pose point2Start = mirrorComplet(4.9942, 4.5239, 50);
+    private final Pose point2 = mirrorComplet(57.8679, 124.2703, 270);
+    private final Pose point2Control1 = mirrorComplet(45.226, 27.8229, 0);
+    private final Pose point2Control2 = mirrorComplet(0, 97.4364, 0);
+    private final Pose point3Start = mirrorComplet(57.8679, 124.2703, 270);
+    private final Pose point3 = mirrorComplet(47.1539, 132.7987, 270);
+    private final Pose point3Control1 = mirrorComplet(45.8444, 123.0964, 0);
+    private final Pose point4Start = mirrorComplet(47.1539, 132.7987, 270);
+    private final Pose point4 = mirrorComplet(57.7479, 124.2304, 270);
+    private final Pose point4Control1 = mirrorComplet(45.7556, 123.1551, 0);
+    private final Pose point5Start = mirrorComplet(57.7479, 124.2304, 270);
+    private final Pose point5 = mirrorComplet(8.3555, 46.5212, 0);
+    private final Pose point5Control1 = mirrorComplet(13.6625, 102.5017, 0);
+    private final Pose point5Control2 = mirrorComplet(38.0615, 40.498, 0);
+    private final Pose point6Start = mirrorComplet(8.3555, 46.5212, 0);
+    private final Pose point6 = mirrorComplet(56.4117, 8.2043, 90);
+    private final Pose point6Control1 = mirrorComplet(36.6141, 46.8947, 0);
+    private final Pose point7Start = mirrorComplet(56.4117, 8.2043, 90);
+    private final Pose point7 = mirrorComplet(9.24, 98.0306, 0);
+    private final Pose point7Control1 = mirrorComplet(9.2278, 70.1487, 0);
 
 
     public Path path1() {
