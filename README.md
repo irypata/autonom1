@@ -1,5 +1,4 @@
-am adaugat toate autonoamele posibile, sper ca sunt bune
-
+istg daca mai sunt si acum greseli
 ***
 
 -- legenda --
